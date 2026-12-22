@@ -1,114 +1,55 @@
-<div align="center">
-
-# Jhonatan Oliveira
-
-### Frontend Engineer · Design-driven Developer · Building refined digital experiences
-
-I create polished interfaces and modern digital products where  
-**visual identity, interaction, and code** work together with intention.
-
-<p>
-  <a href="https://www.linkedin.com/in/ojhonoliveira" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.behance.net/ojhonataoliveira" target="_blank">
-    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/ojhonoliveira" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://codepen.io/ojhonoliveira" target="_blank">
-    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" />
-  </a>
-  <a href="https://twitch.tv/p3ves" target="_blank">
-    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" />
-  </a>
+<p align="center">
+  <img src="./assets/hero.svg" alt="Jhonatan Oliveira — Software Engineer and Creative Developer. Design is how it feels. Engineering is how it lasts." width="100%" />
 </p>
 
-</div>
-
----
-
-## About
-
-I'm a developer focused on crafting digital experiences with a strong balance between **aesthetics, functionality, and structure**.
-
-My work lives at the intersection of **frontend engineering**, **visual design**, and **product thinking** — building interfaces that not only look refined, but also feel consistent, performant, and purposeful.
-
-- Graduate in **Systems Analysis and Development**
-- Software Engineering and Full Stack Development student
-- Focused on **frontend architecture**, **UI engineering**, and **brand-oriented product experiences**
-- Expanding deeper into **backend systems**, data modeling, and full-stack product development
-
----
-
-## Core Stack
-
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/React-111111?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-111111?style=flat&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-111111?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=flat&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat&logo=tailwind-css&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Radix_UI-111111?style=flat&logo=radixui&logoColor=white" />
+<p align="center">
+  <a href="https://www.jhonatanoliveira.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://enex.studio">NX Studio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ojhonoliveira/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.behance.net/ojhonataoliveira">Behance</a>
 </p>
 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Node.js-111111?style=flat&logo=nodedotjs&logoColor=5FA04E" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/Prisma-111111?style=flat&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-111111?style=flat&logo=mongodb&logoColor=47A248" />
-</p>
+## A little about me
 
-### UI / Design
-<p>
-  <img src="https://img.shields.io/badge/Figma-111111?style=flat&logo=figma&logoColor=F24E1E" />
-  <img src="https://img.shields.io/badge/Styled_Components-111111?style=flat&logo=styledcomponents&logoColor=DB7093" />
-  <img src="https://img.shields.io/badge/Storybook-111111?style=flat&logo=storybook&logoColor=FF4785" />
-  <img src="https://img.shields.io/badge/Framer-111111?style=flat&logo=framer&logoColor=white" />
-</p>
+I’m a software engineer and creative developer building digital products from **interface to infrastructure**. I care about the details people see and the systems they don't: expressive motion, accessible interaction, thoughtful architecture, and reliable delivery.
 
-### Tools
-<p>
-  <img src="https://img.shields.io/badge/Git-111111?style=flat&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/GitHub-111111?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-111111?style=flat&logo=docker&logoColor=2496ED" />
-  <img src="https://img.shields.io/badge/Notion-111111?style=flat&logo=notion&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-111111?style=flat&logo=jira&logoColor=0052CC" />
-</p>
+My background spans visual design and frontend engineering, while my current work extends into full-stack applications, developer tooling, and product infrastructure. I’m a graduate in Systems Analysis and Development, continuing my studies in software engineering and full-stack development.
 
----
+**What guides my work:** Make it distinctive. Make it useful. Make it last.
 
-## What I Build
+## Selected work
 
-- Modern frontend interfaces with strong visual consistency
-- Design-led websites and digital experiences
-- Full-stack products with thoughtful structure and clean implementation
-- Interfaces where motion, branding, and usability feel naturally connected
+| Product | What it is | Explore |
+| :--- | :--- | :--- |
+| **PING** | A communication platform bringing conversations, calls and shared spaces together. | [Desktop releases](https://github.com/jhonatan-oliveiradev/ping-desktop-releases) |
+| **RIMG+** | A local-first workflow for batch image preparation, compression and organized exports. | [Website](https://rimgplus.site) · [Releases](https://github.com/jhonatan-oliveiradev/RIMG-Plus-Releases) |
+| **NX Alive** | An open-source studio for creating expressive 2D characters and reusable motion. | [Source](https://github.com/jhonatan-oliveiradev/nx-alive) |
+| **Orla Browser** | A compact desktop browser experimenting with focused navigation and useful tools. | [Source](https://github.com/jhonatan-oliveiradev/orla-browser) |
 
----
+<sub>Some products are developed in private repositories. Public links point to accessible code, releases or product pages.</sub>
 
-## Selected Links
+## My approach
 
-- **Portfolio** — [jhonatanoliveira.com](https://www.jhonatanoliveira.com)
-- **Behance** — [behance.net/ojhonataoliveira](https://www.behance.net/ojhonataoliveira)
-- **LinkedIn** — [linkedin.com/in/ojhonoliveira](https://www.linkedin.com/in/ojhonoliveira/)
+**01 / Design-led engineering** — Visual systems, deliberate motion, accessibility and interaction that serves the product.
 
----
+**02 / Architecture with intent** — Reusable components, clear boundaries, maintainable code and scalable foundations.
 
-## GitHub Analytics
+**03 / End-to-end ownership** — From prototyping and frontend development to APIs, databases, deployment and infrastructure.
 
-<div align="center">
-  <img height="170" src="https://stats.jhonatanoliveira.com/api?username=jhonatan-oliveiradev&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" />
-  <img height="170" src="https://stats.jhonatanoliveira.com/api/top-langs/?username=jhonatan-oliveiradev&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" />
-</div>
+## Technologies I work with
 
----
+**Interface & motion**  
+TypeScript · React · Next.js · Tailwind CSS · Framer Motion · GSAP · Figma
 
-<div align="center">
+**Applications & systems**  
+Node.js · NestJS · PostgreSQL · Prisma · Rust · Tauri
 
-### Design, code, and digital presence — shaped with intention
+**Delivery & infrastructure**  
+Docker · GitHub · Linux · CI/CD · Coolify
 
-</div>
+## Beyond the code
+
+I build at the intersection of **product design, engineering and experimentation** through [NX Studio](https://enex.studio). My work is driven by curiosity about how digital experiences can feel more human while staying technically rigorous.
+
+Have something interesting in mind? [Let's connect on LinkedIn](https://www.linkedin.com/in/ojhonoliveira/) or [explore my portfolio](https://www.jhonatanoliveira.com).
+
