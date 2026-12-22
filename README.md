@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Jhonatan Oliveira — Software Engineer and Creative Developer. Design is how it feels. Engineering is how it lasts." width="100%" />
+  <img src="./assets/hero-singularidade.webp" alt="Jhonatan Oliveira — Software Engineer and Creative Developer. Design is how it feels. Engineering is how it lasts." width="100%" />
 </p>
 
 <p align="center">
