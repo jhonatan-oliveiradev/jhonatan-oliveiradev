@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/hero-singularidade.webp" alt="Jhonatan Oliveira — Software Engineer and Creative Developer. Design is how it feels. Engineering is how it lasts." width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/aion-still.webp" />
+    <img src="./assets/hero-singularidade.webp" alt="Jhonatan Oliveira — Software Engineer and Creative Developer. Design is how it feels. Engineering is how it lasts. AION (JO-001), a glowing accretion disk crossing a black hole’s shadow." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -48,6 +51,8 @@ Node.js · NestJS · PostgreSQL · Prisma · Rust · Tauri
 Docker · GitHub · Linux · CI/CD · Coolify
 
 ## Beyond the code
+
+**AION · JO-001** is the black hole in my banner. I rendered this loop with the same WebGL shader that powers the interactive version on [my portfolio](https://www.jhonatanoliveira.com).
 
 I build at the intersection of **product design, engineering and experimentation** through [NX Studio](https://enex.studio). My work is driven by curiosity about how digital experiences can feel more human while staying technically rigorous.
 
